@@ -11,9 +11,12 @@ const PERSPICACIA = 'https://www.jw.org/it/biblioteca-digitale/libri/Perspicacia
 const LIBRI: Record<string, [slug: string, numero: number]> = {
   Genesi: ['genesi', 1],
   Esodo: ['esodo', 2],
+  Levitico: ['levitico', 3],
+  Numeri: ['numeri', 4],
   Deuteronomio: ['deuteronomio', 5],
   Giosuè: ['giosue', 6],
   Giudici: ['giudici', 7],
+  '1 Samuele': ['1-samuele', 9],
   Salmo: ['salmi', 19],
   Proverbi: ['proverbi', 20],
   Matteo: ['matteo', 40],

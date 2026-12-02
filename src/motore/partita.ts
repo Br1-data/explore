@@ -52,7 +52,7 @@ export interface Ascoltatori {
   /** I passi di chi gioca. */
   passo?(): void;
   /** Un suono che avviene una volta, in un punto della scena (fx `suono`). */
-  evento?(cosa: 'corno' | 'giare', x: number): void;
+  evento?(cosa: 'corno' | 'giare' | 'tamburello', x: number): void;
   /** Ciò che si sente nella scena: aggiornato più volte al secondo. */
   paesaggio?(p: Paesaggio): void;
 }

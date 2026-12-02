@@ -6,6 +6,47 @@ import type { Stile } from '@/contenuti/tipi';
  * in comune.ts: aggiungere qui chi compare in un capitolo nuovo.
  */
 export const PERSONAGGI: Record<string, Stile> = {
+  // Capitolo 19.
+  iefte: {
+    tipo: 'uomo',
+    veste: '#6a5a3a',
+    fascia: '#8a3a2a',
+    pelle: '#b0805a',
+    capelli: '#2a1f1a',
+    barba: true,
+    scala: 1.02,
+  },
+  // La figlia di Iefte: giovane, l’unica figlia (Giudici 11:34).
+  'figlia-iefte': {
+    tipo: 'donna',
+    veste: '#d8c8a0',
+    fascia: '#a05a4a',
+    pelle: '#c09068',
+    capelli: '#2a1f1a',
+    velo: '#c87a5a',
+    scala: 0.92,
+  },
+  // Uno degli anziani di Galaad (Giudici 11:5).
+  anziano: {
+    tipo: 'uomo',
+    veste: '#4a5a6a',
+    fascia: '#b09060',
+    pelle: '#b98a62',
+    capelli: '#bfb8ac',
+    barba: true,
+    accessorio: 'bastone',
+    scala: 0.98,
+  },
+  // Una delle compagne della figlia di Iefte (Giudici 11:37, 38).
+  compagna: {
+    tipo: 'donna',
+    veste: '#8a9a7a',
+    fascia: '#c8a060',
+    pelle: '#c79a72',
+    capelli: '#3a2a20',
+    velo: '#b0a08a',
+    scala: 0.92,
+  },
   // Capitolo 18.
   gedeone: {
     tipo: 'uomo',

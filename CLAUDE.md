@@ -14,9 +14,10 @@ sono generici, un capitolo nuovo aggiunge solo contenuti (ed eventualmente sceno
 cinque: Noè, Geova, la moglie di Noè, uno dei figli, uno dei contemporanei), il capitolo 16
 (Barac e Debora, cinque punti di vista: Debora, Barac, Geova, uno dei 10.000, Sisera) e
 il capitolo 17 (Iael, sei punti di vista: Iael, Geova, Sisera, Barac, Debora, la madre di
-Sisera) e il capitolo 18 (Gedeone, cinque: Gedeone, Geova, Ioas, uno dei 300, un soldato
-madianita). Gli altri 49 capitoli compaiono nell’indice come «in preparazione».
-Tutti e cinque hanno le scene comuni in `racconto.ts` (decisione 8): ogni punto di vista
+Sisera), il capitolo 18 (Gedeone, cinque: Gedeone, Geova, Ioas, uno dei 300, un soldato
+madianita) e il capitolo 19 (Iefte e sua figlia, cinque: Iefte, Geova, la figlia, uno degli
+anziani di Galaad, una delle compagne). Gli altri 48 capitoli compaiono nell’indice come «in preparazione».
+Tutti e sei hanno le scene comuni in `racconto.ts` (decisione 8): ogni punto di vista
 vive le stesse scene in cui il suo personaggio era presente, con appunti propri.
 **Prossimo passo:** il capitolo che indicherà il committente, con la stessa struttura
 (modello: `18-gedeone/`).
@@ -287,6 +288,10 @@ src/
         18-gedeone/          Giudici 6:1–7:22; 8:4-23, 28 (gedeone, geova, ioas, trecento, madianita);
                              scenari.ts: ofra (giorno o notte), harod, campoMadian (e villaggio dal 16);
                              racconto.ts: le scene comuni a tutti i ruoli (decisione 8)
+        19-iefte/            Giudici 10:15, 16; 11:1-40 (iefte, geova, figlia, anziano, compagna; Giudici 12
+                             resta fuori, test); scenari.ts: galaad, tob, mizpa, campagna, monti, silo
+                             (il santuario: il fuoco dell’altare con la variabile `olocausto`);
+                             racconto.ts: gli idoli, Tob, Mizpa, la battaglia, il ritorno, i monti, il santuario
   motore/                    generico
     partita.ts               ciclo di gioco, movimento, tocco sui punti, indizi, folle, sequenze, disegno
     figure.ts                persone disegnate (senza volto), pose; Stile e STILE_BASE (gli stili veri li dà la pubblicazione)
@@ -394,7 +399,7 @@ Strumenti di scena già pronti nel motore:
   c’è vita (dopo il diluvio, prima che gli animali escano dall’arca);
 - oggetto `uccello` (corvo, colomba, colomba con la foglia) che va e torna dal punto in
   cui si posa;
-- `fx suono`: un suono che avviene una volta, dove avviene (`corno`, `giare` in pezzi);
+- `fx suono`: un suono che avviene una volta, dove avviene (`corno`, `giare` in pezzi, `tamburello`);
   oggetti `giara` (in mano), `cocci`, `altare` variante 1 (senza fuoco, non crepita);
 - pose: `fermo`, `cammina`, `parla`, `pugno`, `indica`, `alza`, `proclama`,
   `sdraiato`, `coperto` (sdraiato sotto una coperta), `seduto` (per terra: l’angelo
@@ -423,10 +428,11 @@ suoni dalla scena: ogni decimo di secondo la partita gli passa un `Paesaggio`.
   canto di donne, `insegue` gente che corre, `assalto` corni di montone che si
   sovrappongono e grida di guerra, `fuga` passi fitti e urla; le folle `fondo` sono un
   brusio lontano; le `torce` crepitano.
-- **Suoni singoli** (`fx suono`, `cosa`: `corno` o `giare`): avvengono una volta nel punto
+- **Suoni singoli** (`fx suono`, `cosa`: `corno`, `giare` o `tamburello`): avvengono una volta nel punto
   `x` (di norma dove sta chi li produce), più forti e centrati se sono vicini. Servono per
   ciò che accade in un istante: il corno di Gedeone che chiama a raccolta, le 300 giare
-  che vanno in pezzi. `__suono.istantanea().eventi` li elenca in ordine (prova dal vero).
+  che vanno in pezzi, i colpi di tamburello della figlia di Iefte che esce danzando
+  (Giudici 11:34). `__suono.istantanea().eventi` li elenca in ordine (prova dal vero).
 - **Attori** che si spostano (`fx vai`): passi. Chi gioca: passi, bagnati sotto la pioggia.
 - **Variabili**: `pioggia` e `pioggiaFuori` (scrosci, gocce, tuoni oltre 0.6),
   `agitazione`, `livello` (l’acqua che sale si sente come `acqua`), `animali` (a 0

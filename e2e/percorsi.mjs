@@ -21,6 +21,7 @@ const PERCORSI = {
   16: ['debora', 'barac', 'geova', 'volontario', 'sisera'],
   17: ['iael', 'geova', 'sisera', 'barac', 'debora', 'madre'],
   18: ['gedeone', 'geova', 'ioas', 'trecento', 'madianita'],
+  19: ['iefte', 'geova', 'figlia', 'anziano', 'compagna'],
 };
 
 /**
@@ -58,6 +59,13 @@ const SUONI_ATTESI = {
   '18/madianita-campo': { poi: { sorgenti: ['assalto', 'fuga', 'torcia'], eventi: ['corno', 'giare'] } },
   '18/geova-campo': { poi: { sorgenti: ['assalto', 'fuga', 'torcia'], eventi: ['corno', 'giare'] } },
   '18/geova-harod': { sorgenti: ['acqua', 'folla'] },
+  '19/anziano-idoli': { sorgenti: ['pecora', 'folla'], luce: 'giorno' },
+  '19/iefte-tob': { sorgenti: ['fuoco'] },
+  // La figlia esce suonando il tamburello; Ammon in fuga davanti a Iefte; le giovani israelite al santuario.
+  '19/figlia-ritorno': { poi: { eventi: ['tamburello'] } },
+  '19/geova-ritorno': { poi: { eventi: ['tamburello'] } },
+  '19/anziano-battaglia': { poi: { sorgenti: ['fuga'] } },
+  '19/figlia-silo': { poi: { sorgenti: ['folla'] } },
 };
 /** Ciò che si sentiva all’inizio di ogni scena giocata, e alla sua fine (`poi`). */
 const ascoltati = new Map();

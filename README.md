@@ -70,7 +70,14 @@ collegato all'originale su jw.org.
   Geova (le stesse scene, compiendo solo i suoi atti), Ioas (il mattino in cui difese il
   figlio), uno dei 300 (dal corno di Ofra all’inseguimento) e un soldato madianita (il sogno
   del pane d’orzo e la notte della fuga).
-- **263 dettagli** (84 + 49 + 50 + 35 + 45), ognuno con la sua fonte e un contrassegno che dice quanto
+- **Capitolo 19, Iefte e sua figlia** (Giudici 10:15, 16; 11:1-40), da cinque punti di vista
+  che vivono le stesse scene (gli idoli eliminati, Tob, Mizpa, la battaglia, il ritorno a
+  casa, i monti, il santuario), ognuno con i suoi appunti: Iefte (cacciato dai fratellastri,
+  il dialogo con il re di Ammon, il voto, la figlia che gli esce incontro), Geova (accoglie il
+  pentimento, dà il suo spirito a Iefte, accoglie il voto), la figlia (la risposta al padre, i
+  due mesi sui monti, il servizio al santuario), uno degli anziani di Galaad (richiamare
+  l’uomo che avevano disprezzato) e una delle compagne (i monti e le visite di ogni anno).
+- **312 dettagli** (84 + 49 + 50 + 35 + 45 + 49), ognuno con la sua fonte e un contrassegno che dice quanto
   è certo: *È scritto*, *Dai numeri*, *Lo spiega il libro*, *Sembra che*.
 - **Quattro modi di giocare**:
   - *indizi* da trovare ed esaminare nella scena;

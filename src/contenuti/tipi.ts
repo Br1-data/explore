@@ -183,7 +183,7 @@ export type Fx =
    * Un suono che avviene una volta sola, nel punto `x` (di norma dove guarda la scena):
    * un corno che suona, delle giare che vanno in pezzi.
    */
-  | { k: 'suono'; cosa: 'corno' | 'giare'; x?: number };
+  | { k: 'suono'; cosa: 'corno' | 'giare' | 'tamburello'; x?: number };
 
 export type Passo =
   | {

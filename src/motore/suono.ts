@@ -508,7 +508,7 @@ export class Suono {
   }
 
   /** Un suono che avviene una volta, nel punto `x` della scena: più forte e centrato se è vicino. */
-  evento(cosa: 'corno' | 'giare', x: number): void {
+  evento(cosa: 'corno' | 'giare' | 'tamburello', x: number): void {
     this.uditi = [...this.uditi.slice(-49), cosa];
     const p = this.paesaggioCorrente;
     if (!this.ac || !this.banco || !this.mondo || !p || this._muto) return;
@@ -525,9 +525,19 @@ export class Suono {
     catena.connect(this.mondo);
     const t = ac.currentTime + 0.03;
     if (cosa === 'corno') EVENTI.corno(this.banco, g, t, 0.5);
+    else if (cosa === 'tamburello') {
+      // Una sola che suona il tamburello danzando (Giudici 11:34): il ritmo della danza, senza canto.
+      const mezzo = 60 / 104 / 2;
+      for (let i = 0; i < 24; i++) {
+        const passo = i % 8;
+        const ti = t + i * mezzo;
+        if (passo === 0 || passo === 4) EVENTI.tamburo(this.banco, g, ti, 0.4);
+        if (passo === 2 || passo === 3 || passo === 6) EVENTI.tek(this.banco, g, ti, 0.25);
+      }
+    }
     // Più giare che vanno in pezzi quasi insieme.
     else for (let i = 0; i < 5; i++) EVENTI.cocci(this.banco, g, t + caso(0, 0.25), 0.45);
-    window.setTimeout(() => g.disconnect(), 4000);
+    window.setTimeout(() => g.disconnect(), 8000);
   }
 
   // ——— Il letto: vento e pioggia, che ci sono sempre e cambiano intensità ———

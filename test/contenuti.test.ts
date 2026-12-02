@@ -433,6 +433,13 @@ describe('Barac e Debora, Iael: fedeltà al testo', () => {
     }
   });
 
+  it('divide i capitoli come il libro: Iefte (19) si ferma a Giudici 11', () => {
+    // Giudici 12 (Iefte e gli efraimiti) non è fra i passi del capitolo 19.
+    const cap = libro(19);
+    const rif = [...Object.values(cap.versi).map((v) => v.rif), ...Object.values(cap.dettagli).flatMap((d) => d.fonti.map((f) => f.rif))];
+    for (const r of rif) expect(/^Giudici 12:/.test(r), `cap. 19: ${r}`).toBe(false);
+  });
+
   it('cita alla lettera le domande di Sisera e la risposta di Iael', () => {
     const cap = libro(17);
     const testo = cap.versi['gdc-4-17'].testo;
